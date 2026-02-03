@@ -28,6 +28,8 @@ Create a feature-rich, cross-platform utility for managing files with an intuiti
 | `q` or `Ctrl+q`| Quit |
 | `Backspace` | Go up one directory |
 | `Enter` | Open selected folder |
+| `arrow up` | Select the line above |
+| `arrow down` | Select the line below |
 
 ## 📁 Project Structure
 
