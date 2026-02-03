@@ -1,0 +1,5 @@
+/build
+/dist
+/fm_tui.spec
+/v_env
+/__pycache__
